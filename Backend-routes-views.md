@@ -1,6 +1,6 @@
 Tentative and not yet implemented
 
-## /addgame/(int) (post)
+## /library/ (post)
 * Look up the game in the database
 * Add as a Game object
 * Create a GameStatus object
@@ -8,6 +8,7 @@ Tentative and not yet implemented
 
 ## /library/(int) (get)
 * Returns list of GameStatus objects for user (int)
+
 ## /library/details/(int) (get)
 * Returns details of game with id (int)
 
