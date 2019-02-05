@@ -1,13 +1,13 @@
 API auth uses django-rest-auth, which uses django-allauth for registration.
 
 ## Endpoints
-- /auth/v1/register/ (post)
+- /auth/v1/registration/ (post)
 - /auth/v1/login/ (post)
 - /auth/v1/logout/ (post)
 
 ## Routes
 
-### /auth/v1/register/
+### /auth/v1/registration/
 
 Send a post request with account info to register a new account. Username (unique), email (unique), password1/password2 must be the same.
 
