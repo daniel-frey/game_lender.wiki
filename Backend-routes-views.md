@@ -1,27 +1,28 @@
 Tentative and not yet implemented
 
-## /library/ (post)
-* Look up the game in the database
+## POST /library/`<id>`
+* Look up the game in the database of game `<id>`, where id is the igdb game id (NOT gamelender)
 * Add as a Game object
 * Create a GameStatus object
 * Return GameStatus object
 
-## /library/(int) (get)
-* Returns list of GameStatus objects for user (int)
+## GET /library/`<id>`
+* Returns list of GameStatus objects for user `<id>` where id is the user's id
 
-## /library/details/(int) (get)
-* Returns details of game with id (int)
+## GET /library/details/`<id>`
+* Returns details of game with id `<id>`, where id is the gamelender GameStatus object id (NOT igdb)
 
-## /library/borrow/(int) (post)
+## POST /library/borrow/`<id>`
+* makes LoanRequest object for game of `<id>` where id is the gamelender GameStatus object id
 * Send user info
 * Makes and saves LoanRequest object
 * Returns LoanRequest object
 
-## /profile/requests (get)
+## GET /profile/requests
 * returns lists of games requested
 
-## /profile/borrowing (get)
+## GET /profile/borrowing
 * returns list of games user is borrowing
 
-## /profile/loaning (get)
+## GET /profile/loaning
 * returns list of games user is loaning
