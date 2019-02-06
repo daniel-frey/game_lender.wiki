@@ -58,7 +58,7 @@ STRETCH: Game Lender creates automated message to game owner
 
 ## User Goes to their profile
 
-Lender goes to their profile page  
+User goes to their profile page  
 V  
 Game Lender receives get request with user's info  
 V  
